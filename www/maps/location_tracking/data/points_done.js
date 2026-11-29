@@ -71153,6 +71153,30 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.44129, 46.92888]
+      },
+      "properties": {
+        "date": "2026-11-29",
+        "name": "Gurtenbühl allotments",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.420404, 46.91909]
+      },
+      "properties": {
+        "date": "2026-11-29",
+        "name": "Friedhof Köniz",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
