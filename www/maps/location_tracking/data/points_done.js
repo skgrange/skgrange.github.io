@@ -71177,6 +71177,138 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.360057, 48.07833]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Rue des Clefs",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.352933, 48.07569]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Champ de Mars",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.352933, 48.07569]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Place de la Cathédrale",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.359155, 48.07679]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Rue de l'Église",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.357305, 48.07399]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Petite Venice",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.36418, 48.10224]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Decathlon",
+        "type": "Shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.52531, 48.01946]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Porte de Colmar",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.528942, 48.01731]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Boulangerie-Patisserie Hertzog",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.528025, 48.01709]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Carrefour Contact",
+        "type": "Supermarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.532665, 48.01686]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "Tour N°7",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.585137, 48.02405]
+      },
+      "properties": {
+        "date": "2026-12-05",
+        "name": "McDonald’s",
+        "type": "Coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
