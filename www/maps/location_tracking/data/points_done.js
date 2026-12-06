@@ -71309,6 +71309,90 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.401245, 46.93677]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "Pfaffensteig",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.414446, 46.93238]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "Sunnhaldeweg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.420548, 46.93368]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "Wilkerstrasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.427474, 46.9356]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "Steinhölzli",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.428598, 46.93555]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "Fuchsbrunnen",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.435427, 46.93159]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "UniZiegler",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.452118, 46.9322]
+      },
+      "properties": {
+        "date": "2026-12-06",
+        "name": "Gossetstrasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
