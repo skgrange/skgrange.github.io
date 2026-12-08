@@ -71393,6 +71393,54 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.5095, 46.80761]
+      },
+      "properties": {
+        "date": "2026-12-08",
+        "name": "Lohnstorf",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.48354, 46.79993]
+      },
+      "properties": {
+        "date": "2026-12-08",
+        "name": "Hubelgasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.492772, 46.7981]
+      },
+      "properties": {
+        "date": "2026-12-08",
+        "name": "Oberschönegg",
+        "type": "Pass"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.488465, 46.79366]
+      },
+      "properties": {
+        "date": "2026-12-08",
+        "name": "Breiten",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
