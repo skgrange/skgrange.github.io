@@ -71441,6 +71441,30 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.432511, 46.95399]
+      },
+      "properties": {
+        "date": "2026-12-09",
+        "name": "Rollers",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.444206, 46.94072]
+      },
+      "properties": {
+        "date": "2026-12-09",
+        "name": "Dampfzentrale",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
