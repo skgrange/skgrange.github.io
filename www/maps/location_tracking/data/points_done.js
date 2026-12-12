@@ -71477,6 +71477,42 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.578909, 46.50177]
+      },
+      "properties": {
+        "date": "2026-12-12",
+        "name": "Lischenstrasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.56374, 46.49279]
+      },
+      "properties": {
+        "date": "2026-12-12",
+        "name": "Kurve",
+        "type": "Car parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.552685, 46.48919]
+      },
+      "properties": {
+        "date": "2026-12-12",
+        "name": "Panoramaweg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
