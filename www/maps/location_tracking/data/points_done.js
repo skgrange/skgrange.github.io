@@ -71513,6 +71513,66 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.492813, 46.8617]
+      },
+      "properties": {
+        "date": "2026-12-13",
+        "name": "Kirchliches Zentrum Toffen",
+        "type": "Car parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.50764, 46.84584]
+      },
+      "properties": {
+        "date": "2026-12-13",
+        "name": "Müsche",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.506395, 46.8417]
+      },
+      "properties": {
+        "date": "2026-12-13",
+        "name": "Moos",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.506063, 46.83095]
+      },
+      "properties": {
+        "date": "2026-12-13",
+        "name": "Einschlagstrasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.506409, 46.83551]
+      },
+      "properties": {
+        "date": "2026-12-13",
+        "name": "Wiesenweg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
