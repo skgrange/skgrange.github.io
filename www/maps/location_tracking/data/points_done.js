@@ -71573,6 +71573,18 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.450509, 46.92889]
+      },
+      "properties": {
+        "date": "2026-12-15",
+        "name": "Gurten Apotheke Drogerie",
+        "type": "Shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
