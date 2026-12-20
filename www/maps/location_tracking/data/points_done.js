@@ -71597,6 +71597,78 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.860299, 46.68595]
+      },
+      "properties": {
+        "date": "2026-12-20",
+        "name": "Peter-Ober-Allee",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.871648, 46.69229]
+      },
+      "properties": {
+        "date": "2026-12-20",
+        "name": "Interlaken-Ost",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.882605, 46.69394]
+      },
+      "properties": {
+        "date": "2026-12-20",
+        "name": "Eisenbahnbrücke Interlaken",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.88386, 46.69481]
+      },
+      "properties": {
+        "date": "2026-12-20",
+        "name": "Katzenpfad",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.853098, 46.6888]
+      },
+      "properties": {
+        "date": "2026-12-20",
+        "name": "Goldei Promenade",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.861099, 46.68798]
+      },
+      "properties": {
+        "date": "2026-12-20",
+        "name": "Des Alpes",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
