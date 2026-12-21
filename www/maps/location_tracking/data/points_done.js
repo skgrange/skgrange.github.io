@@ -71681,6 +71681,126 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.500752, 47.00987]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Sand",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.5366, 47.05588]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Holzmühle",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.660802, 47.18102]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Aeschi",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.719591, 47.22379]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Stadönz",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.083129, 47.37274]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "McDonald’s",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.08384, 47.3732]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Decathlon",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.178391, 47.38782]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Hypiplatz",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.34034, 47.35025]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Reussbrücke",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.342263, 47.35112]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "Bremgarten",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.596823, 47.39625]
+      },
+      "properties": {
+        "date": "2026-12-21",
+        "name": "McDonald’s",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
