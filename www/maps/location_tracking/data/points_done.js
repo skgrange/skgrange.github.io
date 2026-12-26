@@ -71825,6 +71825,18 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [8.026492, 46.62106]
+      },
+      "properties": {
+        "date": "2026-12-26",
+        "name": "Talgüetli",
+        "type": "Car parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
