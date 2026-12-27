@@ -71837,6 +71837,54 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.414457, 46.92084]
+      },
+      "properties": {
+        "date": "2026-12-27",
+        "name": "Schloss Köniz",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.420895, 46.92308]
+      },
+      "properties": {
+        "date": "2026-12-27",
+        "name": "Weidweg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.427917, 46.9249]
+      },
+      "properties": {
+        "date": "2026-12-27",
+        "name": "Granitstrasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.440933, 46.92761]
+      },
+      "properties": {
+        "date": "2026-12-27",
+        "name": "Burdiweg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
