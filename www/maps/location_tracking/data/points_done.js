@@ -71885,6 +71885,18 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.444603, 46.95761]
+      },
+      "properties": {
+        "date": "2026-12-27",
+        "name": "Indian Kitchen",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
