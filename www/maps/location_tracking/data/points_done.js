@@ -71897,6 +71897,102 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.881623, 46.29407]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Visp",
+        "type": "Railway station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.747526, 46.02264]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Petit Royal",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.736848, 46.01136]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Zmuttweg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.746131, 46.01957]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Kirchplatz",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.746206, 46.02018]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Edward's Bar - Café",
+        "type": "Coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.732286, 46.00896]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Zmuttbach",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.731451, 46.00658]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Zum See",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.748449, 46.02355]
+      },
+      "properties": {
+        "date": "2026-12-28",
+        "name": "Coop",
+        "type": "Supermarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
