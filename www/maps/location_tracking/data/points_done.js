@@ -71993,6 +71993,30 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.385101, 46.96645]
+      },
+      "properties": {
+        "date": "2026-12-29",
+        "name": "Stägmattsteg",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.387925, 46.95734]
+      },
+      "properties": {
+        "date": "2026-12-29",
+        "name": "Eichholzstrasse",
+        "type": "Attraction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
