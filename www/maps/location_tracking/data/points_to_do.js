@@ -2676,6 +2676,18 @@ var points_to_do = [{
         "name": "Passo San Boldo",
         "type": "To-do"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.895637, 46.62043]
+      },
+      "properties": {
+        "date": "",
+        "name": "Isenfluh",
+        "type": "To-do"
+      }
     }
   ]
 }];
