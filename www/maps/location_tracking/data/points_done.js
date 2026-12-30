@@ -72017,6 +72017,18 @@ var points_done = [{
       "type": "Feature",
       "geometry": {
         "type": "Point",
+        "coordinates": [7.502919, 46.92708]
+      },
+      "properties": {
+        "date": "2026-12-30",
+        "name": "Hans im Glück",
+        "type": "Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
         "coordinates": [-0.59075, 51.51056]
       },
       "properties": {
